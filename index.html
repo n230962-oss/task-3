@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>RGUKT Canteen</title>
+<link rel="stylesheet" href="style.css">
+<script src="script.js" defer></script>
+</head>
+<body>
+<header><h1>RGUKT Canteen</h1></header>
+<nav>
+<a href="#home">Home</a>
+<a href="#variables">Variables &amp; Scope</a>
+<a href="#functions">Functions</a>
+<a href="#events">Events</a>
+<a href="#triggers">Event Triggers</a>
+<a href="#popups">Popup Boxes</a>
+<a href="#menu">Food Menu &amp; Cart</a>
+</nav>
+<main>
+<section id="home" class="hero">
+<h2>WELCOME TO CANTEEN</h2>
+<p>Explore JavaScript concepts by ordering food from the campus canteen.</p>
+<a class="link-button" href="#menu">Explore Food Menu</a>
+</section>
+<section id="variables">
+<h2>Variables &amp; Scope</h2>
+<p>Choose a variable or scope type to see its use in the canteen and a sample calculation.</p>
+<div class="demo-buttons">
+<button data-variable="var">var</button>
+<button data-variable="let">let</button>
+<button data-variable="const">const</button>
+<button data-variable="global">Global Scope</button>
+<button data-variable="function">Function Scope</button>
+<button data-variable="block">Block Scope</button>
+<button data-variable="lexical">Lexical Scope</button>
+</div>
+<div id="variableOutput" class="demo-output" aria-live="polite">Select a type above.</div>
+</section>
+<section id="functions">
+<h2>Functions</h2>
+<p>Choose a function type to see its purpose, code and calculated output here on the page.</p>
+<div class="demo-buttons">
+<button data-function="declaration">Function Declaration</button>
+<button data-function="expression">Function Expression</button>
+<button data-function="arrow">Arrow Function</button>
+<button data-function="anonymous">Anonymous Function</button>
+<button data-function="iife">IIFE</button>
+</div>
+<div id="functionOutput" class="demo-output" aria-live="polite">Select a function type above.</div>
+</section>
+<section id="events">
+<h2>Events</h2>
+<p>Try clicking, double-clicking, hovering and pressing a key. The messages appear below.</p>
+<button id="eventButton">Test Mouse Events</button>
+<label>Search / keyboard event <input id="search" type="text" placeholder="Type here"></label>
+<p id="eventMessage" aria-live="polite">Event messages appear here.</p>
+<form id="eventForm">
+<label>Test customer name <input id="testName" required></label>
+<button type="submit">Test Form Events</button>
+</form>
+</section>
+<section id="triggers">
+<h2>Event Triggers</h2>
+<p>Try programmatic clicks, event listeners and custom events.</p>
+<button id="triggerButton">Trigger Event</button>
+<button id="autoAdd">Auto Add to Cart</button>
+<button id="removeListener">Remove Event Listener</button>
+<button id="customEvent">Generate Custom Event</button>
+<p id="triggerMessage" aria-live="polite">Trigger messages appear here.</p>
+</section>
+<section id="popups">
+<h2>Popup Boxes</h2>
+<p>Use browser popups to enter a name, confirm an order or display a notification.</p>
+<button onclick="popupbox()">Details / Prompt</button>
+<button onclick="conf()">Confirm Order</button>
+<button onclick="ale()">Alert Box</button>
+<p id="customerDisplay" aria-live="polite"></p>
+</section>
+<section id="menu">
+<h2>Food Menu &amp; Shopping Cart</h2>
+<label>Search food <input id="foodSearch" type="search" placeholder="Search food items"></label>
+<div class="food-grid" id="foodMenu"></div>
+<h3>Your Cart</h3>
+<div id="cartItems" aria-live="polite">Your cart is empty.</div>
+<div class="bill">
+<p>Items: <span id="count">0</span></p>
+<p>Subtotal: ₹<span id="total">0.00</span></p>
+<p>Discount (10%): ₹<span id="discount">0.00</span></p>
+<p>GST (5% after discount): ₹<span id="gst">0.00</span></p>
+<p><strong>Final bill: ₹<span id="finalBill">0.00</span></strong></p>
+<button id="placeOrder">Place Order</button>
+</div>
+<p id="orderStatus" aria-live="polite"></p>
+</section>
+</main>
+<footer>RGUKT Canteen | Interactive JavaScript Lab</footer>
+</body>
+</html>
