@@ -1,0 +1,292 @@
+/* General Styling */
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* Header */
+
+header {
+    text-align: center;
+    background: black;
+    color: aliceblue;
+    padding: 12px;
+}
+
+/* Navigation */
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 6px;
+    background: floralwhite;
+    padding: 12px;
+}
+
+nav a {
+    color: black;
+    background: whitesmoke;
+    padding: 10px 14px;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+nav a:hover,
+.link-button:hover {
+    background: #ddd;
+}
+
+/* Sections */
+
+section {
+    padding: 28px;
+    margin: 18px auto;
+    max-width: 1100px;
+    background: white;
+    border-radius: 12px;
+}
+
+/* Home Section */
+
+.hero {
+    min-height: 280px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    color: white;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(0,0,0,.8),
+            rgba(0,0,0,.25)
+        ),
+        url("foodcourt.png") center/cover;
+
+    position: relative;
+    overflow: hidden;
+}
+
+/* Particles.js */
+
+#particles-js {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    z-index: 0;
+}
+
+/* Rellax.js */
+
+.home {
+    position: relative;
+    z-index: 1;
+}
+
+/* Buttons */
+
+button,
+.link-button {
+    background: black;
+    color: azure;
+    border: 0;
+    padding: 10px 16px;
+    margin: 5px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #444;
+}
+
+.link-button {
+    display: inline-block;
+    text-decoration: none;
+}
+
+/* Input Fields */
+
+input {
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 5px;
+    margin: 6px;
+}
+
+input[type=number] {
+    width: 75px;
+}
+
+label {
+    display: inline-block;
+    margin: 5px;
+}
+
+/* Food Menu Grid */
+
+.food-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(190px, 1fr));
+    gap: 16px;
+    margin-top: 18px;
+}
+
+/* Food Cards */
+
+.food-card {
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    padding: 12px;
+    transition: transform 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.food-card:hover {
+    border-color: #555;
+    transform: translateY(-5px);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.food-card img {
+    width: 100%;
+    height: 145px;
+    object-fit: cover;
+    border-radius: 7px;
+}
+
+/* Shopping Cart */
+
+.cart-row {
+    padding: 15px;
+    margin: 10px 0;
+    background: #f5f5f5;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+}
+
+/* Bill */
+
+.bill {
+    margin-top: 16px;
+    background: #f5f5f5;
+    padding: 14px;
+    border-radius: 8px;
+}
+
+/* Final Bill */
+
+#finalBill {
+    color: green;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* Order Status */
+
+#orderStatus {
+    color: green;
+    font-weight: bold;
+}
+
+/* Event Demonstrations */
+
+.demo-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+}
+
+.demo-output {
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    background: #f7f7f7;
+}
+
+.demo-output h3 {
+    margin-top: 0;
+}
+
+.demo-output pre {
+    background: #202020;
+    color: #fff;
+    padding: 14px;
+    border-radius: 6px;
+    overflow-x: auto;
+    white-space: pre;
+}
+
+.demo-result {
+    font-weight: bold;
+}
+.canteen-details {
+    background: #f5f5f5;
+    padding: 20px;
+    border-radius: 10px;
+    border-left: 5px solid orange;
+}
+
+.canteen-details h3 {
+    color: darkorange;
+}
+
+.canteen-details li {
+    margin: 8px 0;
+}
+
+#customerDisplay {
+    color: green;
+    font-weight: bold;}
+    #contact {
+    text-align: center;
+}
+
+#contactForm {
+    max-width: 450px;
+    margin: auto;
+    text-align: left;
+}
+
+#contactForm input,
+#contactForm select,
+#contactForm textarea {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0 15px;
+    border: 1px solid #aaa;
+    border-radius: 6px;
+}
+
+#customerDisplay {
+    color: green;
+    font-weight: bold;
+}
+
+/* Footer */
+
+footer {
+    background: black;
+    color: white;
+    text-align: center;
+    padding: 16px;
+}
